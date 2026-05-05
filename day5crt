@@ -1,0 +1,135 @@
+// #include<iostream>
+// using namespace std;
+
+// class Tvs{
+//     public:
+//     string name;
+//     int engine;
+//     float service;
+
+
+// };
+// int main (){
+// Tvs b;
+// b.name="ronin";
+// b.engine= 250;
+// b.service=1.2;
+
+// cout<< b.engine <<endl;
+// cout<<b.name;
+   
+
+     
+// }
+
+
+
+// #include<iostream>
+// using namespace std;
+// int main (){
+//     for (int i=1; i<=5; i++){
+//         for (int j=1; j<=i; j++){
+//             cout <<"*";
+
+//         }
+//         cout <<"\n";
+//     }
+
+
+// //lower triangle
+
+// for (int i= 5-1; i>=1; i--){
+//     for (int j=1; j<=i; j++){
+//         cout <<"*";
+//     }
+//     cout <<"\n";
+// }
+// }
+
+
+
+// #include<iostream>
+// using namespace std;
+// int calculateArea(int length, int width){
+//     return length*width;-+
+
+// }
+
+// int main (){
+
+// int a=10;
+// int b=5;
+//   int area=  calculateArea(a,b);
+//   cout <<area;
+    
+// }
+
+
+
+// #include<iostream>
+// using namespace std;
+
+//     void bellRing(){
+//         cout<<"ting tong ting";
+//     }
+// int main (){
+//     bellRing();
+
+// }
+
+
+
+
+
+// #include<iostream>
+// using namespace std;
+// int ticketnumber(){
+//     return 101;
+// }
+
+// int main (){
+//     cout << ticketnumber();
+
+// }
+
+
+
+// #include <iostream>
+// using namespace std;
+
+// // Function to convert INR to USD
+// float convertToDollar(float inr) {
+//     float rate = 83.0;  // exchange rate
+//     return inr / rate;
+// }
+
+// int main() {
+//     float inr;
+
+//     // User input
+//     cout << "Enter amount in INR: ";
+//     cin >> inr;
+
+//     // Function call
+//     float usd = convertToDollar(inr);
+
+//     cout << "Amount in USD: " << usd;
+
+//     return 0;
+// }
+
+
+
+// #include<iostream>
+// using namespace std;
+
+// float currencyconverter(float rs){
+//     return rs /95.25;
+// }
+// int main (){
+//    cout <<  currencyconverter(200);
+// }
+
+
+
+
